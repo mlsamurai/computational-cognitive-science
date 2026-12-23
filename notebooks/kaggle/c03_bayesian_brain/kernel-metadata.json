@@ -1,0 +1,14 @@
+{
+  "id": "qmarva/cognitive-science-03-the-bayesian-brain",
+  "title": "Cognitive Science · 03 The Bayesian brain",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -18,7 +18,7 @@ introduced as they come.
 |---|---|---|
 | 1 | [fMRI encoding models predict brain activity from GPT-2](https://blog.korolevalab.com/blog/2026/cognitive-science-01-fmri-encoding/)<br>Sixteen hours of one person's fMRI while listening to stories, and GPT-2's activations for every word. Ridge regression from scratch for 81,126 voxels, a noise ceiling from ten listenings, layers, model sizes and hours of data, and which twenty seconds of a story someone heard, read from their brain. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-01-fmri-encoding-models) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c01_fmri_encoding.ipynb) |
 | 2 | [A single biological neuron computes like a deep neural network](https://blog.korolevalab.com/blog/2026/cognitive-science-02-biological-neuron/)<br>A human neuron from the Allen Cell Types Database and a leaky integrate-and-fire model fitted to it, a simulated cortical cell that takes a seven-layer network to copy, a race between one layer and seven, and learning without backpropagation: random feedback, Oja's and Sanger's rules and a sparse code for photographs. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-02-a-neuron-as-a-deep-network) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c02_biological_neuron.ipynb) |
-| 3 | Perception as Bayesian inference, from visual illusions to hallucinations | coming |
+| 3 | [Perception as Bayesian inference, from optical illusions to hallucinations](https://blog.korolevalab.com/blog/2026/cognitive-science-03-bayesian-brain/)<br>The dress survey, 72,000 dot estimates with a known prior, a slow-speed prior read out of speed judgments, an orientation prior measured in photographs, the same optical illusions for 256 people and a vision language model, 447 people who heard tones that were never played, and a predictive coding network that sees digits in noise. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-03-the-bayesian-brain) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c03_bayesian_brain.ipynb) |
 
 ### Part 2. Seeing and attending
 
@@ -73,7 +73,10 @@ lesson 1 is the CC0 dataset of [LeBel et al. (2023)](https://doi.org/10.1038/s41
 Lesson 2 uses the simulations of [Beniaguev, Segev & London (2021)](https://doi.org/10.1016/j.neuron.2021.07.002)
 from their Kaggle datasets (CC BY-SA 4.0), one cell of the [Allen Cell Types Database](https://celltypes.brain-map.org)
 (Allen Institute terms of use, for research and other noncommercial purposes), Fashion-MNIST and the Kodak test
-photographs.
+photographs. Lesson 3 uses the dress survey of Lafer-Sousa and Conway (MIT), the dot estimates of Xiang et al. from
+the Confidence Database (CC0), the orientation data of Bays shared by Taylor and Bays (GPL-3.0), the conditioned
+hallucination data of Martin et al. (CC BY 4.0), and, downloaded at run time without being redistributed, the speed
+judgments of Stocker and Simoncelli and the illusion game of Makowski et al., whose repositories carry no licence.
 
 ## Citing
 
