@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 312" width="760" height="312" role="img" aria-label="Delays instead of a fixed response shape. The features of each volume are copied four times, shifted by one to four volumes, 2 to 8 seconds, and put side by side. A voxel&#x27;s response at time t is then a weighted sum of what was heard 2, 4, 6 and 8 seconds before. Ridge regression learns the four sets of weights together, so every voxel finds its own lag, and the weights over the delays trace its haemodynamic response">
+<title>Delays instead of a fixed response shape. The features of each volume are copied four times, shifted by one to four volumes, 2 to 8 seconds, and put side by side. A voxel&#x27;s response at time t is then a weighted sum of what was heard 2, 4, 6 and 8 seconds before. Ridge regression learns the four sets of weights together, so every voxel finds its own lag, and the weights over the delays trace its haemodynamic response</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="312" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">Four delayed copies let each voxel learn its own lag</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">a finite impulse response model: the response at t sums what was heard 2, 4, 6 and 8 s before</text>
+<text x="75.0" y="82.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">features</text>
+<rect x="30.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="60.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="30.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="30.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="90.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="30.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="60.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="30.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="30.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="90.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="30.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="60.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="30.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="90.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="30.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="60.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="90.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<text x="191.0" y="82.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">shift 1, 2 s</text>
+<rect x="146.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="176.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="206.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="146.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="176.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="146.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="176.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="146.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="176.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="206.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="146.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="176.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="146.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="176.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="146.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="176.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="206.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="146.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="176.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="146.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="176.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="206.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<text x="307.0" y="82.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">shift 2, 4 s</text>
+<rect x="262.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="292.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="322.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="262.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="292.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="322.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="262.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="292.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="322.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="262.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="292.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="322.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="262.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="292.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="322.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="262.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="292.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="322.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="262.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="292.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="322.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="262.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="292.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="322.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="262.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="292.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="322.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<text x="423.0" y="82.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">shift 3, 6 s</text>
+<rect x="378.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="408.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="438.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="378.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="408.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="438.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="378.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="408.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="438.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="378.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="408.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="438.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="378.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="408.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="438.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="378.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="408.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="438.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="378.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="408.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="438.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="378.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="408.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="438.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="378.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="408.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="438.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<text x="539.0" y="82.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">shift 4, 8 s</text>
+<rect x="494.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="524.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="554.0" y="92.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="494.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="524.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="554.0" y="110.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="494.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="524.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="554.0" y="128.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="494.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="524.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="554.0" y="146.0" width="27.0" height="15.0" rx="1" fill="#20262E"/>
+<rect x="494.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="524.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="554.0" y="164.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="494.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="524.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="554.0" y="182.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="494.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="524.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="554.0" y="200.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="494.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<rect x="524.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="554.0" y="218.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="494.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="524.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#12302C"/>
+<rect x="554.0" y="236.0" width="27.0" height="15.0" rx="1" fill="#3CC2B0"/>
+<text x="75.0" y="274.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">as resampled</text>
+<text x="423.0" y="274.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">the four copies the model sees; zeros where the story has no past</text>
+<polyline points="590.0,173.0 612.0,173.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="616.0" y="122.0" width="140.0" height="40.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="686.0" y="146.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">ridge weights</text>
+<text x="686.0" y="184.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">4 × 768 per voxel</text>
+<text x="686.0" y="200.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">for GPT-2&#x27;s vectors</text>
+<text x="14.0" y="296.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">no copy without a shift: in the first 2 s after a word the blood has not answered yet</text>
+</svg>
