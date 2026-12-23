@@ -1,0 +1,17 @@
+{
+  "id": "qmarva/cognitive-science-02-a-neuron-as-a-deep-network",
+  "title": "Cognitive Science · 02 A neuron as a deep network",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "selfishgene/single-neurons-as-deep-nets-nmda-test-data",
+    "selfishgene/single-neurons-as-deep-nets-nmda-train-data"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

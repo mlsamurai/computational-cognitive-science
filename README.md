@@ -17,7 +17,7 @@ introduced as they come.
 | | Lesson | Notebook |
 |---|---|---|
 | 1 | [fMRI encoding models predict brain activity from GPT-2](https://blog.korolevalab.com/blog/2026/cognitive-science-01-fmri-encoding/)<br>Sixteen hours of one person's fMRI while listening to stories, and GPT-2's activations for every word. Ridge regression from scratch for 81,126 voxels, a noise ceiling from ten listenings, layers, model sizes and hours of data, and which twenty seconds of a story someone heard, read from their brain. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-01-fmri-encoding-models) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c01_fmri_encoding.ipynb) |
-| 2 | Dendrites, spikes and learning without backpropagation | coming |
+| 2 | [A single biological neuron computes like a deep neural network](https://blog.korolevalab.com/blog/2026/cognitive-science-02-biological-neuron/)<br>A human neuron from the Allen Cell Types Database and a leaky integrate-and-fire model fitted to it, a simulated cortical cell that takes a seven-layer network to copy, a race between one layer and seven, and learning without backpropagation: random feedback, Oja's and Sanger's rules and a sparse code for photographs. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-02-a-neuron-as-a-deep-network) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c02_biological_neuron.ipynb) |
 | 3 | Perception as Bayesian inference, from visual illusions to hallucinations | coming |
 
 ### Part 2. Seeing and attending
@@ -70,6 +70,10 @@ notebooks install their small helper package, `tfs`, from
 [the first course's repository](https://github.com/mlsamurai/transformers-from-scratch/tree/main/src/tfs). The data
 each lesson uses is downloaded by the notebook from its original source, under that source's licence; the fMRI of
 lesson 1 is the CC0 dataset of [LeBel et al. (2023)](https://doi.org/10.1038/s41597-023-02437-z) on OpenNeuro.
+Lesson 2 uses the simulations of [Beniaguev, Segev & London (2021)](https://doi.org/10.1016/j.neuron.2021.07.002)
+from their Kaggle datasets (CC BY-SA 4.0), one cell of the [Allen Cell Types Database](https://celltypes.brain-map.org)
+(Allen Institute terms of use, for research and other noncommercial purposes), Fashion-MNIST and the Kodak test
+photographs.
 
 ## Citing
 
@@ -77,4 +81,6 @@ lesson 1 is the CC0 dataset of [LeBel et al. (2023)](https://doi.org/10.1038/s41
 
 ## License
 
-Code under the [MIT License](LICENSE).
+Code under the [MIT License](LICENSE). The figures of lesson 2 drawn from the simulations of Beniaguev et al. (its
+hero figure, the neuron of `point-vs-cell` and its cover) are adapted from CC BY-SA 4.0 data and are shared under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) too.
