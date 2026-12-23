@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: "If you use these lessons or their code, please cite them as below."
 type: software
-title: "Computational cognitive science in Python"
+title: "Computational Cognitive Science"
 abstract: >-
-  A course in 21 notebooks that run on the free GPUs of Kaggle and Colab. Each lesson tests one finding of cognitive
-  science on real data from people or brains, with the models written from scratch: fMRI encoding models with
-  language models, perception, attention, memory, concepts, learning and decisions, language, social cognition,
-  emotion and consciousness, and what each means for AI.
+  A course in 21 notebooks that run on the free GPUs of Kaggle and Colab, where AI models, the human brain and
+  psychology meet: fMRI encoding models with language models, perception, attention, memory, concepts, learning and
+  decisions, language, social cognition, emotion and consciousness, each on real data from people or brains.
 authors:
   - given-names: Eva
     family-names: Koroleva

@@ -1,8 +1,8 @@
-# Computational cognitive science in Python
+# Computational Cognitive Science
 
-A free course in 21 lessons on what cognitive science knows about the mind today, from neurons to consciousness,
-tested in code. Each lesson takes one finding, puts a model written from scratch next to real data from people or
-brains, and says what the result means for AI.
+A free course on cognitive science where AI models, the human brain and psychology meet. Each lesson takes one finding
+about the mind, from neurons to consciousness, and works through it on real data from people or brains, next to the
+models that try to explain it.
 
 The course is written for four kinds of readers at once: AI engineers, neuroscientists, psychologists and
 philosophers. Every lesson is a notebook that runs on a free GPU on Kaggle or Colab, and a post on
