@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="The ventral visual stream of the macaque and a convolutional network side by side. Above, four cortical areas in a row, V1, V2, V4 and the inferior temporal cortex, IT: V1 cells answer to oriented edges, V2 to natural textures, V4 to curves and parts of shapes, IT to whole objects such as faces and hands, and the receptive field, the patch of the image a cell looks at, grows at every step. Below, the five stages of a ResNet-50 trained on ImageNet, conv1 to layer4, whose units also look at larger and larger patches. Dashed lines join V4 to layer2 and IT to layer3, the stages that predict each area best in this lesson">
+<title>The ventral visual stream of the macaque and a convolutional network side by side. Above, four cortical areas in a row, V1, V2, V4 and the inferior temporal cortex, IT: V1 cells answer to oriented edges, V2 to natural textures, V4 to curves and parts of shapes, IT to whole objects such as faces and hands, and the receptive field, the patch of the image a cell looks at, grows at every step. Below, the five stages of a ResNet-50 trained on ImageNet, conv1 to layer4, whose units also look at larger and larger patches. Dashed lines join V4 to layer2 and IT to layer3, the stages that predict each area best in this lesson</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6575"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C27A0E"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F8C7E"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D23F57"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A55D8"/></marker>
+</defs>
+<rect width="760" height="380" rx="12" fill="#FFFFFF"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#1D2430">From edges to objects, in the cortex and in a network</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">each stage looks at a wider patch of the image and answers to more complex things</text>
+<text x="14.0" y="84.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#1D2430">the macaque ventral stream</text>
+<rect x="40.0" y="96.0" width="112.0" height="40.0" rx="9" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<text x="96.0" y="120.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#8A5508" xml:space="preserve">V1</text>
+<text x="96.0" y="158.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">oriented edges</text>
+<text x="96.0" y="173.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575"></text>
+<polyline points="156.0,116.0 176.0,116.0" fill="none" stroke="#C27A0E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
+<rect x="180.0" y="96.0" width="112.0" height="40.0" rx="9" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<text x="236.0" y="120.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#8A5508" xml:space="preserve">V2</text>
+<text x="236.0" y="158.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">natural</text>
+<text x="236.0" y="173.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">textures</text>
+<polyline points="296.0,116.0 316.0,116.0" fill="none" stroke="#C27A0E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
+<rect x="320.0" y="96.0" width="112.0" height="40.0" rx="9" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<text x="376.0" y="120.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#8A5508" xml:space="preserve">V4</text>
+<text x="376.0" y="158.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">curves, parts</text>
+<text x="376.0" y="173.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">of shapes</text>
+<polyline points="436.0,116.0 456.0,116.0" fill="none" stroke="#C27A0E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
+<rect x="460.0" y="96.0" width="112.0" height="40.0" rx="9" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<text x="516.0" y="120.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#8A5508" xml:space="preserve">IT</text>
+<text x="516.0" y="158.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">objects, faces,</text>
+<text x="516.0" y="173.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">hands</text>
+<rect x="92.0" y="202.0" width="8.0" height="8.0" rx="4.0" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<rect x="229.0" y="199.0" width="14.0" height="14.0" rx="7.0" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<rect x="364.0" y="194.0" width="24.0" height="24.0" rx="12.0" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<rect x="496.0" y="186.0" width="40.0" height="40.0" rx="20.0" fill="#FCF0DA" stroke="#C27A0E" stroke-width="1.5"/>
+<text x="604.0" y="210.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">receptive field</text>
+<text x="14.0" y="256.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#1D2430">a ResNet-50 trained on ImageNet</text>
+<rect x="40.0" y="268.0" width="112.0" height="40.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
+<text x="96.0" y="292.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">conv1</text>
+<polyline points="156.0,288.0 176.0,288.0" fill="none" stroke="#0F8C7E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-enc)"/>
+<rect x="180.0" y="268.0" width="112.0" height="40.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
+<text x="236.0" y="292.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">layer1</text>
+<polyline points="296.0,288.0 316.0,288.0" fill="none" stroke="#0F8C7E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-enc)"/>
+<rect x="320.0" y="268.0" width="112.0" height="40.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
+<text x="376.0" y="292.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">layer2</text>
+<polyline points="436.0,288.0 456.0,288.0" fill="none" stroke="#0F8C7E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-enc)"/>
+<rect x="460.0" y="268.0" width="112.0" height="40.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
+<text x="516.0" y="292.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">layer3</text>
+<polyline points="576.0,288.0 596.0,288.0" fill="none" stroke="#0F8C7E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-enc)"/>
+<rect x="600.0" y="268.0" width="112.0" height="40.0" rx="9" fill="#E1F3F0" stroke="#0F8C7E" stroke-width="1.5"/>
+<text x="656.0" y="292.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">layer4</text>
+<polyline points="376.0,228.0 376.0,264.0" fill="none" stroke="#6A55D8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382.0" y="248.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">best predicts V4</text>
+<polyline points="516.0,228.0 516.0,264.0" fill="none" stroke="#6A55D8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="522.0" y="248.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">best predicts IT</text>
+<text x="14.0" y="340.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">in the monkey, the identity of an object can be read out of IT about 100 ms after the image</text>
+<text x="14.0" y="360.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">appears (DiCarlo, Zoccolan &amp; Rust, 2012)</text>
+</svg>
