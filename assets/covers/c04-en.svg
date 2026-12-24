@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#232327"/></pattern></defs>
+<rect width="1200" height="630" fill="#161618"/>
+<rect x="600" width="600" height="630" fill="url(#dots)"/>
+<rect x="72" y="64" width="313" height="40" rx="8" fill="none" stroke="#4A4D55" stroke-width="1.4"/>
+<circle cx="92" cy="84" r="5" fill="#FF3636"/>
+<text x="106.0" y="90.0" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="400" fill="#9DA3AE" text-anchor="start" >c04_ventral_stream.ipynb</text>
+<text x="68.0" y="214.0" font-family="'IBM Plex Sans', sans-serif" font-size="66" font-weight="600" fill="#F2F3F5" text-anchor="start" letter-spacing="-1">Accuracy rose,</text>
+<text x="68.0" y="288.0" font-family="'IBM Plex Sans', sans-serif" font-size="66" font-weight="600" fill="#F2F3F5" text-anchor="start" letter-spacing="-1">IT didn&#x27;t care</text>
+<text x="72.0" y="372.0" font-family="'IBM Plex Sans', sans-serif" font-size="26" font-weight="400" fill="#9DA3AE" text-anchor="start" >Twenty vision models against</text>
+<text x="72.0" y="408.0" font-family="'IBM Plex Sans', sans-serif" font-size="26" font-weight="400" fill="#9DA3AE" text-anchor="start" >monkey neurons and human eyes</text>
+<rect x="72" y="548" width="28" height="3" fill="#FF3636"/>
+<text x="72.0" y="580.0" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="400" fill="#6E7380" text-anchor="start" >Computational Cognitive Science</text>
+<text x="636.0" y="140.0" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="400" fill="#6E7380" text-anchor="start" letter-spacing="1">SHARE OF IT EXPLAINED</text><line x1="636" y1="450" x2="1076" y2="450" stroke="#4A4D55" stroke-width="1.4"/><line x1="636" y1="170" x2="636" y2="450" stroke="#4A4D55" stroke-width="1.4"/><circle cx="707.7" cy="262.8" r="7" fill="#FF3636"/><circle cx="853.4" cy="250.9" r="7" fill="#FF3636"/><circle cx="873.5" cy="253.7" r="7" fill="#FF3636"/><circle cx="914.0" cy="249.1" r="7" fill="#FF3636"/><circle cx="921.0" cy="265.6" r="7" fill="#FF3636"/><circle cx="923.4" cy="248.8" r="7" fill="#FF3636"/><circle cx="940.6" cy="250.5" r="7" fill="#FF3636"/><circle cx="975.5" cy="251.6" r="7" fill="#FF3636"/><circle cx="977.8" cy="252.6" r="7" fill="#FF3636"/><circle cx="991.1" cy="250.2" r="7" fill="#FF3636"/><circle cx="993.7" cy="247.7" r="7" fill="#FF3636"/><circle cx="1003.2" cy="249.8" r="7" fill="#FF3636"/><circle cx="1009.8" cy="245.3" r="7" fill="#FF3636"/><circle cx="1014.5" cy="247.4" r="7" fill="#FF3636"/><circle cx="1022.7" cy="257.9" r="7" fill="#FF3636"/><circle cx="1028.8" cy="260.3" r="7" fill="#FF3636"/><text x="636.0" y="490.0" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="400" fill="#6E7380" text-anchor="start" letter-spacing="1">IMAGENET ACCURACY  →</text>
+</svg>
