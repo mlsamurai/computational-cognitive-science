@@ -25,7 +25,7 @@ introduced as they come.
 | | Lesson | Notebook |
 |---|---|---|
 | 4 | [Vision models and the ventral stream, from tuning curves to shape bias](https://blog.korolevalab.com/blog/2026/cognitive-science-04-ventral-stream/)<br>Hubel and Wiesel's gratings on a ResNet-50, face and category channels and what their lesions cost, 168 IT and 88 V4 sites of two monkeys predicted by ridge regression written from scratch, human and monkey IT on 92 images, Geirhos's cue-conflict images for ten people and the network, and twenty models from AlexNet to ViT-H, where better ImageNet accuracy stopped meaning a better model of IT. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-04-the-ventral-stream) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c04_ventral_stream.ipynb) |
-| 5 | Attention, working memory and the binding problem in people and VLMs | coming |
+| 5 | [Attention, working memory and the binding problem in people and VLMs](https://blog.korolevalab.com/blog/2026/cognitive-science-05-attention-binding/)<br>Wolfe's visual search data and Guided Search fitted from scratch, people's search against the clock, the same displays for Qwen3-VL with its attention maps, dots counted after flashes of 40 to 640 ms, Treisman's illusory conjunctions in 200 people and in the model, swap errors in working memory with a mixture model fitted by EM, a spotlight added to the model, and six models from Qwen3-VL-2B to Qwen3.5-9B. | [Kaggle](https://www.kaggle.com/code/qmarva/cognitive-science-05-attention-and-binding) · [Colab](https://colab.research.google.com/github/mlsamurai/computational-cognitive-science/blob/main/notebooks/colab/c05_attention_binding.ipynb) |
 | 6 | Intuitive physics and core knowledge in infants and V-JEPA | coming |
 
 ### Part 3. Memory and knowledge
@@ -81,6 +81,10 @@ Lesson 4 uses the public half of the monkey recordings of Majaj et al. (2015) as
 92-image data of Kriegeskorte et al. (2008) from the RSA toolbox (MIT), the cue-conflict images and human responses of
 Geirhos et al. (2019) (CC BY 4.0), and model weights from torchvision, from Geirhos et al. and from Salman et al. (2020,
 MIT), each under its own terms.
+Lesson 5 uses the illusory conjunction data of Gunschera et al. (2023) (CC BY 4.0) and, downloaded at run time without
+being redistributed, the visual search data of Wolfe, Palmer and Horowitz (2010) from the Wolfe lab's page, the
+numerosity data of Cheyette and Piantadosi (2020) and the working memory data of Bays, Catalao and Husain (2009) from
+OSF, which carry no licence; the Qwen3-VL and Qwen3.5 weights are under Apache-2.0.
 
 ## Citing
 
