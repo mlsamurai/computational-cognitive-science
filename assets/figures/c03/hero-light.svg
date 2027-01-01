@@ -24,7 +24,10 @@
 <polyline points="400.0,266.0 730.0,266.0" fill="none" stroke="#5B6575" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="604.8,266.0 604.8,274.0" fill="none" stroke="#D23F57" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="604.8" y="290.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">74% senses, 26% expectation</text>
-<text x="30.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">expectation (prior)</text>
-<text x="200.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">what the senses say (likelihood)</text>
-<text x="460.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">what you see (posterior)</text>
+<polyline points="30.0,312.0 48.0,312.0" fill="none" stroke="#6A55D8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">expectation (prior)</text>
+<polyline points="212.0,312.0 230.0,312.0" fill="none" stroke="#C27A0E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">what the senses say (likelihood)</text>
+<polyline points="500.0,312.0 518.0,312.0" fill="none" stroke="#D23F57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="524.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#5B6575">what you see (posterior)</text>
 </svg>
